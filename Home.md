@@ -123,4 +123,4 @@ Another function exercised in this class is a function that reads parameters fro
        a.add(temp1);
 
        a.drawFunctions(1000, 600, new Range(-10,10), new Range(-5,15),600);`
-![](https://im3.ezgif.com/tmp/ezgif-3-07c4900c5907.jpg)
+![](https://i.postimg.cc/hPBK2Pq1/git.jpg)
