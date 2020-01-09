@@ -99,23 +99,38 @@ the polynom is represented from shape: (-/+)Ax^b(-/+)Bx(-/+)c |bâN A,B,Câ�
 
 # Complex function
    -void plus(function f1)
+
                         Add to this complex_function the f1 complex_function
 
    -void mul(function f1)
+
                        Multiply this complex_function with the f1 complex_function
+
   -void mul(function f1)
+
                        Divides this complex_function with the f1 complex_function
+
   -void max(function f1)
+
                       Computes the maximum over this complex_function and the f1 complex_function
-   -void min(function f1)
+   
+-void min(function f1)
+
                       Computes the minimum over this complex_function and the f1 complex_function
-    -void comp(function f1)
+   
+ -void comp(function f1)
+
                      This method wrap the f1 complex_function with this function: this.f(f1(x))
-    -function left()
+    
+-function left()
                   returns the left side of the complex function
-     -function right()
+     
+-function right()
+
                   returns the right side of the complex function
+
      -operation getop()
+
                   get the operation of the complex function
 
      this class is works like polynom and monom class, Performs mathematical operations on complex functions.
